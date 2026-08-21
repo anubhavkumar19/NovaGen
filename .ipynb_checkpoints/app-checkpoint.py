@@ -101,7 +101,7 @@ if st.button("🚀 Run NovaGen Analysis", type="primary"):
             features_df[f'Placeholder_Feature_{i}'] = 0.0
 
     # Generate the prediction using your loaded Random Forest Model
-    prediction = model.predict(features_df)
+    prediction = model.predict(features_df.values)
     
     # Display the final prediction output
     st.subheader("🎯 Prediction Result")
